@@ -1,16 +1,21 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is the frontend of an Instagram-like social media application developed using React (Vite). It features an Instagram-style landing page, separate login and signup pages, and a dynamic feed page where users can view posts with images and captions, like posts, and add comments. The frontend uses React Router for client-side navigation, React Hooks (useState, useEffect) for state management, and the Fetch API to communicate with a Node.js and Express backend. User authentication is handled using JWT tokens stored in the browser, which are sent with API requests to access protected routes. The UI follows a clean, responsive, and Instagram-inspired design, and the project demonstrates real-world frontend development practices including component-based architecture, API integration, and GitHub version control.
+Key Points
 
-Currently, two official plugins are available:
+Frontend built using React (Vite)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Instagram-like landing page UI
 
-## React Compiler
+Separate Login and Signup pages
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Dynamic feed with posts, likes, and comments
 
-## Expanding the ESLint configuration
+Client-side routing using React Router
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Backend communication using Fetch API
+
+JWT-based authentication handling
+
+Responsive and clean UI design
+
+Version controlled and hosted on GitHub
